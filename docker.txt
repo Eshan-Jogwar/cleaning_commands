@@ -1,0 +1,4 @@
+docker image prune :	Only dangling images.
+docker container prune :	All stopped containers.
+docker volume prune :	Warning: Deletes all local volumes not used by at least one container (this is where your persistent data lives!).
+docker network prune : All networks not used by at least one container.
